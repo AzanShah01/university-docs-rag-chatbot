@@ -78,7 +78,7 @@ university-docs-rag-chatbot/
 Python 3.10–3.12 is recommended for broad package compatibility.
 
 ```powershell
-git clone <your-repository-url>
+git clone https://github.com/AzanShah01/university-docs-rag-chatbot.git
 cd university-docs-rag-chatbot
 python -m venv venv
 venv\Scripts\Activate.ps1
