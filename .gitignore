@@ -10,3 +10,6 @@ env/
 faiss_index/
 models/
 .agents/
+.pytest_cache/
+.coverage
+htmlcov/

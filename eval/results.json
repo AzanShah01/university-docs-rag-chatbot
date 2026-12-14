@@ -1,0 +1,122 @@
+{
+  "metrics": {
+    "dataset": "synthetic sample data in eval/sample_data.json",
+    "embedding_backend": "hashing-1024 lexical baseline (not semantic model)",
+    "documents": 6,
+    "answerable_questions": 7,
+    "unanswerable_questions": 1,
+    "hit_at_1": 0.8571,
+    "hit_at_3": 1.0,
+    "hit_at_5": 1.0,
+    "mrr": 0.9286,
+    "citation_hit_rate": 1.0,
+    "expected_term_recall_in_answer": 0.9333
+  },
+  "rows": [
+    {
+      "question": "What must students submit for the final thesis and what is the deadline?",
+      "expected_document": "sample-thesis-guidelines.pdf",
+      "expected_page": 3,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Students must submit two printed copies of the final thesis and one PDF copy to the department office. The submission deadline is 15 June. A signed supervisor approval form must be included with the thesis copies. Students below the attendance threshold may be barred from the final examination unless the department approves a documented medical excuse. Students must maintain at least seventy five percent attendance in each course.",
+      "top_citations": [
+        "sample-thesis-guidelines.pdf p.3",
+        "sample-attendance-policy.pdf p.2",
+        "sample-exam-rules.pdf p.4"
+      ]
+    },
+    {
+      "question": "What attendance percentage is required in each course?",
+      "expected_document": "sample-attendance-policy.pdf",
+      "expected_page": 2,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Students must maintain at least seventy five percent attendance in each course. Students below the attendance threshold may be barred from the final examination unless the department approves a documented medical excuse.",
+      "top_citations": [
+        "sample-attendance-policy.pdf p.2",
+        "sample-scholarship-rules.pdf p.5",
+        "sample-exam-rules.pdf p.4"
+      ]
+    },
+    {
+      "question": "What CGPA and documents are required for scholarship eligibility?",
+      "expected_document": "sample-scholarship-rules.pdf",
+      "expected_page": 5,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Scholarship applications require a transcript, domicile certificate, and income certificate. Applicants need a minimum CGPA of 3.00 and must not have a failed course in the previous semester.",
+      "top_citations": [
+        "sample-scholarship-rules.pdf p.5",
+        "sample-exam-rules.pdf p.4",
+        "sample-attendance-policy.pdf p.2"
+      ]
+    },
+    {
+      "question": "How many library books can undergraduate students borrow and for how long?",
+      "expected_document": "sample-library-guide.pdf",
+      "expected_page": 1,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Undergraduate students may borrow three books for fourteen days.",
+      "top_citations": [
+        "sample-library-guide.pdf p.1",
+        "sample-thesis-guidelines.pdf p.3",
+        "sample-exam-rules.pdf p.4"
+      ]
+    },
+    {
+      "question": "What must students bring to an examination and what devices are banned?",
+      "expected_document": "sample-exam-rules.pdf",
+      "expected_page": 4,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Students must bring a university identity card and examination slip to every paper. Mobile phones and smart watches are not allowed inside the examination hall. Students must submit two printed copies of the final thesis and one PDF copy to the department office. Students must maintain at least seventy five percent attendance in each course.",
+      "top_citations": [
+        "sample-exam-rules.pdf p.4",
+        "sample-attendance-policy.pdf p.2",
+        "sample-thesis-guidelines.pdf p.3"
+      ]
+    },
+    {
+      "question": "Which documents are needed for hostel admission?",
+      "expected_document": "sample-hostel-guide.pdf",
+      "expected_page": 2,
+      "retrieved_rank": 1,
+      "answer_found": true,
+      "answer": "Hostel applicants submit an admission form, CNIC copy, and fee receipt to the hostel office.",
+      "top_citations": [
+        "sample-hostel-guide.pdf p.2",
+        "sample-thesis-guidelines.pdf p.3",
+        "sample-scholarship-rules.pdf p.5"
+      ]
+    },
+    {
+      "question": "When do I need to hand in my dissertation?",
+      "expected_document": "sample-thesis-guidelines.pdf",
+      "expected_page": 3,
+      "retrieved_rank": 2,
+      "answer_found": false,
+      "answer": "I could not find a clear answer in the uploaded documents.",
+      "top_citations": [
+        "sample-scholarship-rules.pdf p.5",
+        "sample-thesis-guidelines.pdf p.3",
+        "sample-attendance-policy.pdf p.2"
+      ]
+    },
+    {
+      "question": "What is the cafeteria menu for Friday?",
+      "expected_document": null,
+      "expected_page": null,
+      "retrieved_rank": null,
+      "answer_found": false,
+      "answer": "I could not find a clear answer in the uploaded documents.",
+      "top_citations": [
+        "sample-thesis-guidelines.pdf p.3",
+        "sample-attendance-policy.pdf p.2",
+        "sample-hostel-guide.pdf p.2"
+      ]
+    }
+  ],
+  "notice": "Synthetic sample data written for this repository. These are not real university policies and results must not be presented as real-world accuracy."
+}

@@ -1,0 +1,107 @@
+{
+  "documents": [
+    {
+      "name": "sample-thesis-guidelines.pdf",
+      "page_number": 3,
+      "text": "Thesis Submission Requirements. Students must submit two printed copies of the final thesis and one PDF copy to the department office. The submission deadline is 15 June. A signed supervisor approval form must be included with the thesis copies."
+    },
+    {
+      "name": "sample-attendance-policy.pdf",
+      "page_number": 2,
+      "text": "Attendance Policy. Students must maintain at least seventy five percent attendance in each course. Students below the attendance threshold may be barred from the final examination unless the department approves a documented medical excuse."
+    },
+    {
+      "name": "sample-scholarship-rules.pdf",
+      "page_number": 5,
+      "text": "Scholarship Eligibility. Applicants need a minimum CGPA of 3.00 and must not have a failed course in the previous semester. Scholarship applications require a transcript, domicile certificate, and income certificate."
+    },
+    {
+      "name": "sample-library-guide.pdf",
+      "page_number": 1,
+      "text": "Library Borrowing Guide. Undergraduate students may borrow three books for fourteen days. A book can be renewed once if no other student has reserved it. Late returns incur a daily fine."
+    },
+    {
+      "name": "sample-exam-rules.pdf",
+      "page_number": 4,
+      "text": "Examination Rules. Students must bring a university identity card and examination slip to every paper. Mobile phones and smart watches are not allowed inside the examination hall."
+    },
+    {
+      "name": "sample-hostel-guide.pdf",
+      "page_number": 2,
+      "text": "Hostel Admission Guide. Hostel applicants submit an admission form, CNIC copy, and fee receipt to the hostel office. Rooms are allocated by merit and distance from the university."
+    }
+  ],
+  "notice": "Synthetic sample data written for this repository. These are not real university policies and results must not be presented as real-world accuracy.",
+  "questions": [
+    {
+      "expected_document": "sample-thesis-guidelines.pdf",
+      "expected_page": 3,
+      "expected_terms": [
+        "two printed copies",
+        "15 June",
+        "supervisor approval"
+      ],
+      "question": "What must students submit for the final thesis and what is the deadline?"
+    },
+    {
+      "expected_document": "sample-attendance-policy.pdf",
+      "expected_page": 2,
+      "expected_terms": [
+        "seventy five percent",
+        "final examination"
+      ],
+      "question": "What attendance percentage is required in each course?"
+    },
+    {
+      "expected_document": "sample-scholarship-rules.pdf",
+      "expected_page": 5,
+      "expected_terms": [
+        "3.00",
+        "transcript",
+        "income certificate"
+      ],
+      "question": "What CGPA and documents are required for scholarship eligibility?"
+    },
+    {
+      "expected_document": "sample-library-guide.pdf",
+      "expected_page": 1,
+      "expected_terms": [
+        "three books",
+        "fourteen days"
+      ],
+      "question": "How many library books can undergraduate students borrow and for how long?"
+    },
+    {
+      "expected_document": "sample-exam-rules.pdf",
+      "expected_page": 4,
+      "expected_terms": [
+        "identity card",
+        "Mobile phones"
+      ],
+      "question": "What must students bring to an examination and what devices are banned?"
+    },
+    {
+      "expected_document": "sample-hostel-guide.pdf",
+      "expected_page": 2,
+      "expected_terms": [
+        "admission form",
+        "fee receipt"
+      ],
+      "question": "Which documents are needed for hostel admission?"
+    },
+    {
+      "question": "When do I need to hand in my dissertation?",
+      "expected_document": "sample-thesis-guidelines.pdf",
+      "expected_page": 3,
+      "expected_terms": [
+        "15 June"
+      ]
+    },
+    {
+      "expected_document": null,
+      "expected_page": null,
+      "expected_terms": [],
+      "question": "What is the cafeteria menu for Friday?"
+    }
+  ]
+}

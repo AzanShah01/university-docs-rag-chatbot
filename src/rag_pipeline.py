@@ -43,8 +43,33 @@ SECTION_PHRASES = {
 }
 
 
+SYNONYMS = {
+    "percentage": "percent",
+    "required": "require",
+    "requires": "require",
+    "requirement": "require",
+    "requirements": "require",
+    "needed": "need",
+    "needs": "need",
+    "must": "require",
+}
+
+
+def _canonical_word(word: str) -> str:
+    word = SYNONYMS.get(word, word)
+    # Small deterministic stemmer for lexical reranking only. Semantic
+    # retrieval still uses the original text and embedding model.
+    for suffix in ("ing", "ed", "es", "s"):
+        if len(word) > 5 and word.endswith(suffix):
+            return word[: -len(suffix)]
+    return word
+
+
 def _words(text: str) -> set[str]:
-    return set(re.findall(r"[a-z0-9]+", text.lower()))
+    return {
+        _canonical_word(word)
+        for word in re.findall(r"[a-z0-9]+", text.lower())
+    }
 
 
 def meaningful_words(text: str) -> set[str]:
